@@ -51,7 +51,7 @@ Dungeons in regions that are 3 or more regions below your highest region receive
 There are currently 8 available regions.
 
 #### [[Regions/Kanto]]
-* **Subregions:** Sevii Islands 123, Sevii Islands 4567 (available post-Kanto)
+* **Subregions:** Sevii Islands 123 (available after defeating [Blaine](Gyms/Cinnabar Island)), Sevii Islands 4567 (available post-Hoenn)
 * **Notable Locations:**
     * Dock: [[Towns/Vermilion City]]
     * Safari: [[Towns/Safari Zone]]
@@ -62,7 +62,7 @@ There are currently 8 available regions.
     * Safari: [[Towns/National Park]]
     * Berry Master: [[Towns/Goldenrod City]]
 #### [[Regions/Hoenn]]
-* **Subregions:** Orre 1, Orre 2 (available post-Hoenn)
+* **Subregions:** Orre (Part 1 available post-Hoenn, Part 2 available post-Unova)
 * **Notable Locations:**
     * Dock: [[Towns/Slateport City]]
     * Berry Master: [[Towns/Mauville City]]
